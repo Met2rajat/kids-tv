@@ -1,0 +1,14 @@
+{
+  "tv": {
+    "versionCode": 1,
+    "versionName": "1.0",
+    "apkUrl": "https://github.com/Met2rajat/kids-tv/releases/latest/download/KidsTV-Player.apk",
+    "notes": "First official release of Kids TV."
+  },
+  "admin": {
+    "versionCode": 1,
+    "versionName": "1.0",
+    "apkUrl": "https://github.com/Met2rajat/kids-tv/releases/latest/download/KidsTV-Admin.apk",
+    "notes": "First official release of Kids TV Admin."
+  }
+}
