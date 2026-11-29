@@ -2,13 +2,13 @@
   "tv": {
     "versionCode": 1,
     "versionName": "1.0",
-    "apkUrl": "https://github.com/Met2rajat/kids-tv/releases/latest/download/KidsTV-Player.apk",
+    "apkUrl": "https://github.com/Met2rajat/kids-tv/releases/download/v1.0/KidsTV-Player.apk",
     "notes": "First official release of Kids TV."
   },
   "admin": {
-    "versionCode": 1,
-    "versionName": "1.0",
-    "apkUrl": "https://github.com/Met2rajat/kids-tv/releases/latest/download/KidsTV-Admin.apk",
-    "notes": "First official release of Kids TV Admin."
+    "versionCode": 2,
+    "versionName": "1.1",
+    "apkUrl": "https://github.com/Met2rajat/kids-tv/releases/download/v1.1/KidsTV-Admin.apk",
+    "notes": "Search aur Category Filter add kiya gaya hai."
   }
 }
