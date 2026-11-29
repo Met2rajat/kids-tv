@@ -1,14 +1,14 @@
 {
   "tv": {
-    "versionCode": 2,
-    "versionName": "1.1",
-    "apkUrl": "https://github.com/Met2rajat/kids-tv/releases/download/v1.1/KidsTV-Player.apk",
-    "notes": "Remote Timer, Cute Lock Screen aur Auto-Update fix add kiya gaya hai."
+    "versionCode": 3,
+    "versionName": "1.2",
+    "apkUrl": "https://github.com/Met2rajat/kids-tv/releases/download/v1.2/KidsTV-Player.apk",
+    "notes": "TV Watch Alert heartbeat support add kiya gaya hai."
   },
   "admin": {
-    "versionCode": 2,
-    "versionName": "1.1",
-    "apkUrl": "https://github.com/Met2rajat/kids-tv/releases/download/v1.1/KidsTV-Admin.apk",
-    "notes": "TV Timer Control, Search, Category Filter aur Auto-Update fix add kiya gaya hai."
+    "versionCode": 3,
+    "versionName": "1.2",
+    "apkUrl": "https://github.com/Met2rajat/kids-tv/releases/download/v1.2/KidsTV-Admin.apk",
+    "notes": "30 min / 1 Hour TV Watch Alerts aur ON/OFF control add kiya gaya hai."
   }
 }
