@@ -1,14 +1,14 @@
 {
   "tv": {
-    "versionCode": 3,
-    "versionName": "1.2",
-    "apkUrl": "https://github.com/Met2rajat/kids-tv/releases/download/v1.2/KidsTV-Player.apk",
-    "notes": "TV Watch Alert heartbeat support add kiya gaya hai."
+    "versionCode": 4,
+    "versionName": "1.3",
+    "apkUrl": "https://github.com/Met2rajat/kids-tv/releases/download/v1.3/KidsTV-Player.apk",
+    "notes": "Non-blocking Corner Update Dot aur TV Watch Heartbeat add kiya gaya hai."
   },
   "admin": {
-    "versionCode": 3,
-    "versionName": "1.2",
-    "apkUrl": "https://github.com/Met2rajat/kids-tv/releases/download/v1.2/KidsTV-Admin.apk",
-    "notes": "30 min / 1 Hour TV Watch Alerts aur ON/OFF control add kiya gaya hai."
+    "versionCode": 4,
+    "versionName": "1.3",
+    "apkUrl": "https://github.com/Met2rajat/kids-tv/releases/download/v1.3/KidsTV-Admin.apk",
+    "notes": "Naya Settings tab, About section aur silent Update notification add kiya gaya hai."
   }
 }
